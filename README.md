@@ -4,7 +4,7 @@ A neural network that predicts if tomorrow will be a smog day in Lahore, Faisala
 
 ## Live Link
 
-Add the Streamlit app link here after deployment.
+https://smog-pytorch-mlflow-f6njnohfq9wb8z8mdtdyfa.streamlit.app/
 
 ## Problem
 
